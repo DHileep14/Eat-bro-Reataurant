@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat Mama! restaurant website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="logo">
+            <img src="food imgs/food logo.jpg" alt="Eat Mama logo">
+            <center><b>Eat Mama!</b></center>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#main">Services</a></li>
+                <li><a href="#about">About us</a></li>
+            </ul>
+        </nav>
+        <div class="right">
+            <button class="signin" onclick="location.href='signin.html'">Sign in</button>
+            <button class="signup" onclick="location.href='signup.html'">Sign up</button>
+            <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</button>
+        </div>
+    </header>
+
+    <section class="food">
+        <div class="foodany">
+            <div class="info">
+                <h1><span>Eat Mama!</span> Ma Restaurant lo Food ki Chala Craze Vundi Mama</h1>
+                <p>Hey, our delicious food is waiting for you!</p>
+            </div>
+            <div class="exp">
+                <button onclick="toggleExplore()">Explore More</button>
+            </div>
+        </div>
+        <div class="biryani">
+            <img src="food imgs\fry.jpg" alt="Biryani">
+        </div>
+    </section>
+
+    <section class="explore-section" id="exploreSection">
+        <h2>Explore Our Menu</h2>
+        <div class="container">
+            
+            
+            <div class="items"> <img src="food imgs\st ch.jpeg" alt="Starters">
+
+                <h3>Starters</h3><p>From ₹120</p></div>
+
+            <div class="items"> <img src="food imgs/desert.jpg" alt="Desserts">
+                <h3>Desserts</h3><p>From ₹80</p></div>
+
+            <div class="items"><img src="food imgs/shakes.jpeg" alt="Shakes">
+                <h3>Shakes</h3><p>From ₹90</p></div>
+            
+
+
+
+        </div>
+    </section>
+
+    <main id="main">
+        <h2>Popular Dishes</h2>
+        <div class="container">
+            <div class="items">
+                <img src="food imgs/burger.jpeg" alt="Delicious burger">
+                <h3>Burger - ₹150</h3>
+                <p>Fresh ingredients, cooked to perfection.</p>
+            </div>
+            <div class="items">
+                <img src="food imgs/pizza.jpeg" alt="Delicious cheesy pizza with your favorite toppings" title="Pizza">
+                <h3>Pizza - ₹250</h3>
+                <p>Delicious cheesy pizza with your favorite toppings.</p>
+            </div>
+            <div class="items">
+                <img src="food imgs/panner65.jpeg" alt="Paneer 65 - spicy and crispy paneer dish" title="Paneer 65">
+                <h3>Paneer 65 - ₹180</h3>
+                <p>Spicy and crispy paneer dish.</p>
+            </div>
+            <div class= "items">
+                <img src="food imgs/lolipop.jpeg" alt="Chicken Lollipop" title="Chicken Lollipop">
+                <h3>Chicken Lollipop - ₹220</h3>
+                <p>Juicy and crispy chicken lollipops.</p>
+            </div>
+        </div>
+    </main>
+    <!-- Menu Section -->
+<section id="menu">
+    <h2>Explore Our Menu</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <img src="food imgs/st ch.jpeg" alt="Starters">
+            <h3>Starters</h3>
+            <p>From ₹120</p>
+        </div>
+        <div class="menu-item">
+            <img src="food imgs/desert.jpg" alt="Desserts">
+            <h3>Desserts</h3>
+            <p>From ₹80</p>
+        </div>
+        <div class="menu-item">
+            <img src="food imgs/shakes.jpeg" alt="Shakes">
+            <h3>Shakes</h3>
+            <p>From ₹90</p>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <div class="about-content">
+        <img src="food imgs\food logo.jpg" alt="Restaurant Image">
+        <p>Welcome to "Eat Mama!" - your ultimate food paradise. We serve delicious and high-quality dishes with fresh ingredients.<br> Our chefs bring magic to your taste buds with every meal.</p>
+    </div>
+</section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
